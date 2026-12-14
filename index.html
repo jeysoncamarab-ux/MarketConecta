@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Marketplace Conecta: compra rápida, comparación de productos y tecnología.">
+  <title>Marketplace Conecta</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="menu-icon" aria-label="Abrir menú">☰</button>
+    <a class="brand" href="#" aria-label="Marketplace Conecta, inicio"><span>🛒</span> Marketplace Conecta</a>
+    <button class="user-icon" aria-label="Mi perfil">●</button>
+  </header>
+
+  <nav class="segment-nav" aria-label="Segmentos">
+    <button class="segment active" data-screen="1">Profesionales con poco tiempo</button>
+    <button class="segment" data-screen="2">Consumidores frecuentes y ocasionales</button>
+    <button class="segment" data-screen="3">Compradores de productos tecnológicos</button>
+  </nav>
+
+  <main>
+    <section class="screen active" id="screen-1" aria-labelledby="title-1">
+      <div class="intro">
+        <p class="eyebrow">Compra simple y rápida</p>
+        <h1 id="title-1">Encuentra lo que necesitas</h1>
+        <p>Explora productos y completa tu compra en pocos pasos.</p>
+      </div>
+      <label class="search"><span>⌕</span><input type="search" placeholder="Buscar productos..." aria-label="Buscar productos"></label>
+      <div class="categories">
+        <button>💻 <span>Tecnología</span></button><button>👕 <span>Moda</span></button><button>⌂ <span>Hogar</span></button><button>••• <span>Más</span></button>
+      </div>
+      <div class="quick-banner"><span class="banner-icon">⚡</span><div><strong>Compra rápida</strong><p>Completa tu compra en minutos.</p></div></div>
+      <h2>Resumen de compra</h2>
+      <article class="product-card checkout">
+        <div class="product-emoji">💻</div><div class="product-info"><h3>Laptop 14 pulgadas</h3><p>Producto seleccionado</p><small>Envío: S/ 15.00</small></div>
+        <strong class="price">S/ 2,499</strong>
+        <div class="total"><span>Total</span><strong>S/ 2,514</strong></div>
+        <button class="primary full" id="buy-fast">🛒 Comprar ahora</button>
+      </article>
+      <p class="notice" id="fast-message" role="status"></p>
+    </section>
+
+    <section class="screen" id="screen-2" aria-labelledby="title-2">
+      <div class="intro"><p class="eyebrow">Elige con confianza</p><h1 id="title-2">Comparar productos</h1><p>Revisa precios y opiniones antes de decidir.</p></div>
+      <label class="search"><span>⌕</span><input type="search" placeholder="Buscar productos..." aria-label="Buscar productos"></label>
+      <div class="compare-grid">
+        <article class="product-card product-option"><label class="compare-check"><input type="checkbox" checked> Comparar</label><div class="product-emoji large">🎧</div><h3>Audífonos A</h3><strong class="price">S/ 149</strong><p class="rating">★ 4.5 <small>(320 opiniones)</small></p></article>
+        <article class="product-card product-option"><label class="compare-check"><input type="checkbox"> Comparar</label><div class="product-emoji large">🎧</div><h3>Audífonos B</h3><strong class="price">S/ 129</strong><p class="rating">★ 4.3 <small>(210 opiniones)</small></p></article>
+      </div>
+      <div class="info-panel"><strong>💬 Opiniones de compradores</strong><p>“Buena calidad y precio. La entrega fue puntual.”</p></div>
+      <article class="order-card"><span class="order-icon">🚚</span><div><strong>Seguimiento de pedido</strong><p>Consulta el estado de tu compra.</p></div><span>›</span></article>
+      <button class="primary full" id="compare-button">⚖ Comparar seleccionados</button>
+      <p class="notice" id="compare-message" role="status"></p>
+    </section>
+
+    <section class="screen" id="screen-3" aria-labelledby="title-3">
+      <div class="intro"><p class="eyebrow">Información antes de comprar</p><h1 id="title-3">Productos tecnológicos</h1><p>Consulta especificaciones y condiciones de compra.</p></div>
+      <label class="search"><span>⌕</span><input type="search" placeholder="Buscar tecnología..." aria-label="Buscar tecnología"></label>
+      <article class="product-card tech-product">
+        <div class="product-emoji laptop">💻</div><div class="product-info"><h2>Laptop Gamer</h2><ul class="specs"><li>Procesador Intel Core i7</li><li>16 GB de memoria RAM</li><li>512 GB SSD</li></ul><strong class="price">S/ 3,999</strong></div>
+      </article>
+      <div class="info-panel warranty"><strong>🛡 Información adicional</strong><p>✓ Garantía: 12 meses</p><p>✓ Devolución: hasta 7 días</p><p>✓ Disponibilidad: en stock</p></div>
+      <button class="primary full" id="buy-tech">🛒 Comprar</button>
+      <p class="notice" id="tech-message" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="bottom-nav">
+    <a href="#inicio" class="bottom-link active">⌂<span>Inicio</span></a>
+    <a href="#ofertas" class="bottom-link">◇<span>Ofertas</span></a>
+    <a href="#pedidos" class="bottom-link">🛒<span>Pedidos</span></a>
+    <a href="#perfil" class="bottom-link">♙<span>Perfil</span></a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
